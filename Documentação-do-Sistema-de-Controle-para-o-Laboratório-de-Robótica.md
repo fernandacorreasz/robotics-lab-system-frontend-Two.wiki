@@ -8,7 +8,7 @@ Otimização de Recursos: Simplificar a gestão de inventário e empréstimos de
 Colaboração: Estimular a troca de conhecimentos através de um fórum integrado e biblioteca de tutoriais.
 
 Modelagem de Dados
-![robotics_lab_system - public](https://github.com/user-attachments/assets/c91ab3b7-7a04-4f57-964d-5751ee519f9b)
+
 
 3. Arquitetura do Projeto
 O sistema segue a arquitetura camada MVC (Model-View-Controller):
@@ -21,10 +21,6 @@ Containerização: Docker para garantir consistência em diferentes ambientes.
 Monitoramento: 
 Integração com Datadog e Sonar para análise e monitoramento contínuo.
 
-![image](https://github.com/user-attachments/assets/d3be700a-d921-4d8c-ab3a-e443833f6571)
-![image](https://github.com/user-attachments/assets/4cfc7a88-49aa-417c-b03b-8c7384c641b4)
-![image](https://github.com/user-attachments/assets/0d68adb2-5d48-4bab-8bce-8cf22efd80a4)
-![image](https://github.com/user-attachments/assets/3cde6330-cd5d-4d11-ba3f-a35cd3db5071)
 
 4. Requisitos do Projeto
 * Cadastro de Usuários: Permitir o registro de diferentes tipos de usuários com permissões específicas.
